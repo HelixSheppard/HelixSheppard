@@ -1,16 +1,17 @@
-## Hi there 👋
+# Yo, I'm HelixSheppard 📝
 
-<!--
-**HelixSheppard/HelixSheppard** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+iOS developer. Terminal dweller.
 
-Here are some ideas to get you started:
+**Currently:** Learning SQL and Perl; Exploring performance; Building a game prototype.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**A few things about me:** iOS developer · Go & PostgreSQL.
+
+**Spoken languages:** Native Lithuanian, fluent Bulgarian
+
+**Things I'm into:** open source, databases and self-hosting
+
+**Off the clock:** I learned Git before I learned HTML.
+
+**Daily drivers:** `Zig` · `TypeScript, React & Node.js` · `Python` · `Rust & Linux` · `PHP` · `Haskell` · `Bash`
+
+Feel free to reach out if something here resonates.
